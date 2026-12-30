@@ -44,7 +44,7 @@ Add your Gemini API key in AiHelper.kt, then run it in Android Studio.
 The v2.0 APK includes live AI answers. If you build from source, add your
 own Gemini API key. Without one, "Ask AI" shows offline safety advice.
 
-- ## Download
+## Download
 **[Download the latest CallShield APK](https://github.com/nanditha-07/CallShield/releases/latest)** (v1.1, Android 10 or newer)
 
 | Version | What's in it |
