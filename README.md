@@ -44,5 +44,10 @@ Add your Gemini API key in AiHelper.kt, then run it in Android Studio.
 "Ask AI" needs a Gemini API key. Without one, it shows built-in
 safety advice. All other features work without a key.
 
-## Demo
-- [Download the APK](https://github.com/nanditha-07/CallShield/releases)
+- ## Download
+**[Download the latest CallShield APK](https://github.com/nanditha-07/CallShield/releases/latest)** (v1.1, Android 10 or newer)
+
+| Version | What's in it |
+|---|---|
+| v1.1 (latest) | WRITE WHAT CHANGED HERE |
+| v1.0 | First release |
