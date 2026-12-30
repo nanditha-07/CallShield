@@ -30,6 +30,3 @@ Each later report takes off 10 points.
 
 ## Setup
 Add your Gemini API key in AiHelper.kt, then run it in Android Studio.
-
-## Demo video
-[Add link]
