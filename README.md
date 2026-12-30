@@ -49,5 +49,5 @@ safety advice. All other features work without a key.
 
 | Version | What's in it |
 |---|---|
-| v1.1 (latest) | WRITE WHAT CHANGED HERE |
+| v1.1 (latest) |Live AI answers enabled|
 | v1.0 | First release |
