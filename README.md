@@ -30,3 +30,16 @@ Each later report takes off 10 points.
 
 ## Setup
 Add your Gemini API key in AiHelper.kt, then run it in Android Studio.
+
+## How to test
+1. Install on Android 10 or newer and open CallShield.
+2. Enter a family number, tap "Save and start shield" and allow
+   "Display over other apps". Go back and tap it again.
+3. Tap "Turn on caller check" and choose CallShield.
+4. Call the phone from a number that is not in its contacts.
+5. Tap the shield and tick two red flags. A warning appears.
+6. Tap "Report caller" twice. The score becomes 90.
+7. Call again. The "Potential Scammer" warning appears.
+
+"Ask AI" needs a Gemini API key. Without one, it shows built-in
+safety advice. All other features work without a key.
