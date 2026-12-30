@@ -41,8 +41,8 @@ Add your Gemini API key in AiHelper.kt, then run it in Android Studio.
 6. Tap "Report caller" twice. The score becomes 90.
 7. Call again. The "Potential Scammer" warning appears.
 
-"Ask AI" needs a Gemini API key. Without one, it shows built-in
-safety advice. All other features work without a key.
+The v2.0 APK includes live AI answers. If you build from source, add your
+own Gemini API key. Without one, "Ask AI" shows offline safety advice.
 
 - ## Download
 **[Download the latest CallShield APK](https://github.com/nanditha-07/CallShield/releases/latest)** (v1.1, Android 10 or newer)
